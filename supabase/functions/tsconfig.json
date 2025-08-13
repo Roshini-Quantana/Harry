@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["es2020", "dom", "webworker"],
+    "strict": false,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "noImplicitAny": false,
+    "types": ["./global.d.ts"]
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.js",
+    "global.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
